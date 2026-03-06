@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "settings": {
+    "currency": "USD",
+    "alerts": {
+      "atr_k": 2.0,
+      "zscore_threshold": 2.5,
+      "volume_spike": 1.5
+    },
+    "report_profile": {
+      "tone": "balanced",
+      "detail_level": "concise",
+      "horizon": "swing",
+      "focus_areas": ["risk", "drivers", "positioning"],
+      "risk_preference": "moderate"
+    }
+  },
+  "assets": [
+    {
+      "symbol": "NVDA",
+      "shares": 100,
+      "average_cost": 173.23,
+      "sector": "Technology",
+      "priority": "core",
+      "tags": ["ai", "semis"]
+    },
+    {
+      "symbol": "TSLA",
+      "shares": 20,
+      "average_cost": 407.89,
+      "sector": "Consumer Cyclical",
+      "priority": "satellite"
+    },
+    {
+      "symbol": "AAPL",
+      "shares": 100,
+      "average_cost": 246.23,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "MSFT",
+      "shares": 35,
+      "average_cost": 369.70,
+      "sector": "Technology",
+      "priority": "core"
+    },
+    {
+      "symbol": "AMZN",
+      "shares": 40,
+      "average_cost": 181.40,
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "symbol": "JPM",
+      "shares": 30,
+      "average_cost": 193.15,
+      "sector": "Financial Services"
+    }
+  ]
+}
