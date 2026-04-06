@@ -107,6 +107,12 @@ Replay a historical run:
 uv run alpha replay 1 --debug
 ```
 
+## Example Output
+
+Sample daily report preview:
+
+![AlphaInsight daily report example](assets/daily_report.jpg)
+
 ## CLI Reference
 
 ### `alpha report`
